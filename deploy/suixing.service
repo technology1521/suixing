@@ -1,0 +1,33 @@
+[Unit]
+Description=Suixing standalone relay
+After=network-online.target
+
+[Service]
+Type=simple
+DynamicUser=yes
+StateDirectory=suixing
+StateDirectoryMode=0700
+WorkingDirectory=/opt/suixing
+EnvironmentFile=/etc/suixing.conf
+ExecStart=/opt/suixing/relay -site ${SUIXING_ORIGIN} -store /var/lib/suixing/devices.json -proxy-ip
+Restart=on-failure
+RestartSec=4
+UMask=0077
+NoNewPrivileges=yes
+PrivateDevices=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+CapabilityBoundingSet=
+LimitNOFILE=16384
+MemoryMax=768M
+CPUQuota=150%
+TasksMax=256
+Environment=GOMEMLIMIT=512MiB
+
+[Install]
+WantedBy=multi-user.target

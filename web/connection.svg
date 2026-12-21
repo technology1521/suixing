@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" fill="none">
+  <defs>
+    <pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="1" fill="#a7c4b4"/>
+    </pattern>
+    <radialGradient id="glow"><stop stop-color="#e0efd9"/><stop offset="1" stop-color="#e0efd9" stop-opacity="0"/></radialGradient>
+    <linearGradient id="green" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#0a523d"/><stop offset="1" stop-color="#00835f"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="163" cy="105" rx="144" ry="95" fill="url(#glow)"/>
+  <rect x="10" y="22" width="300" height="156" rx="78" fill="url(#grid)" opacity=".52"/>
+  <path d="M49 149Q43 80 133 38T271 60Q292 97 241 142T119 175" stroke="#6da790" stroke-dasharray="4 5"/>
+  <circle cx="125" cy="41" r="4" fill="#19966d"/><circle cx="177" cy="166" r="3.7" fill="#19966d"/>
+  <ellipse cx="165" cy="158" rx="117" ry="9" fill="#dae9d9" opacity=".74"/>
+  <g transform="rotate(-6 143 112)" stroke="#163d31" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="69" y="53" width="146" height="97" rx="11" fill="#fafff8"/>
+    <rect x="77" y="61" width="130" height="81" rx="5" fill="url(#green)" stroke="none"/>
+    <g stroke-width="4"><path d="m97 81 9 8-9 8m16 0h14" stroke="#d7f597"/><path d="M97 114h58m7 0h13m-78 12h31" stroke="#8bcead"/></g>
+    <path d="M54 146h176c0 8-4 11-10 11H64c-7 0-10-4-10-11Z" fill="#eff8ea"/>
+    <path d="M127 147h29" stroke-width="4"/>
+  </g>
+  <g transform="rotate(9 227 113)" stroke="#163d31" stroke-width="2.5" stroke-linejoin="round">
+    <rect x="198" y="66" width="61" height="101" rx="12" fill="#113d2d"/>
+    <rect x="194" y="63" width="61" height="101" rx="12" fill="#fafff8"/>
+    <path d="M217 70h14m-14 86h14" stroke-linecap="round"/>
+    <path d="M201 85a4 4 0 0 1 4-4h28a4 4 0 0 1 4 4v11a4 4 0 0 1-4 4h-23l-9 6Z" fill="#c9ec90" stroke="none"/>
+    <path d="M248 114a4 4 0 0 0-4-4h-27a4 4 0 0 0-4 4v10a4 4 0 0 0 4 4h22l9 7Z" fill="#00835f" stroke="none"/>
+    <path d="M208 90h21m-9 29h20" stroke="#498245" stroke-linecap="round"/>
+    <path d="M220 119h20" stroke="#fff" stroke-linecap="round"/>
+  </g>
+  <path d="M233 25q0 13 11 13-11 0-11 13 0-13-11-13 11 0 11-13" fill="#c0e880" stroke="#163d31" stroke-width="1.7"/>
+  <path d="M45 78v13m-6.5-6.5h13" stroke="#00835f" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

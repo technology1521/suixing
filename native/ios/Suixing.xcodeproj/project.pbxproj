@@ -1,0 +1,220 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 56;
+    objects = {
+        AAAAAAAAAAAAAAAAAAAAAA64 /* SuixingApp.swift */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA78; };
+        AAAAAAAAAAAAAAAAAAAAAA65 /* Protocol.swift */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA79; };
+        AAAAAAAAAAAAAAAAAAAAAA66 /* Security.swift */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA7A; };
+        AAAAAAAAAAAAAAAAAAAAAA67 /* Relay.swift */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA7B; };
+        AAAAAAAAAAAAAAAAAAAAAA68 /* Session.swift */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA7C; };
+        AAAAAAAAAAAAAAAAAAAAAA69 /* Demo.swift */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA7D; };
+        AAAAAAAAAAAAAAAAAAAAAA6A /* DevicesView.swift */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA7E; };
+        AAAAAAAAAAAAAAAAAAAAAA6B /* WorkspaceView.swift */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA7F; };
+        AAAAAAAAAAAAAAAAAAAAAA6C /* ChatView.swift */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA80; };
+        AAAAAAAAAAAAAAAAAAAAAA6D /* Assets.xcassets */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA81; };
+        AAAAAAAAAAAAAAAAAAAAAA6E /* PairScanner.swift */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA83; };
+        AAAAAAAAAAAAAAAAAAAAAA78 /* SuixingApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SuixingApp.swift; sourceTree = "<group>"; };
+        AAAAAAAAAAAAAAAAAAAAAA79 /* Protocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Protocol.swift; sourceTree = "<group>"; };
+        AAAAAAAAAAAAAAAAAAAAAA7A /* Security.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Security.swift; sourceTree = "<group>"; };
+        AAAAAAAAAAAAAAAAAAAAAA7B /* Relay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Relay.swift; sourceTree = "<group>"; };
+        AAAAAAAAAAAAAAAAAAAAAA7C /* Session.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Session.swift; sourceTree = "<group>"; };
+        AAAAAAAAAAAAAAAAAAAAAA7D /* Demo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Demo.swift; sourceTree = "<group>"; };
+        AAAAAAAAAAAAAAAAAAAAAA7E /* DevicesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DevicesView.swift; sourceTree = "<group>"; };
+        AAAAAAAAAAAAAAAAAAAAAA7F /* WorkspaceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkspaceView.swift; sourceTree = "<group>"; };
+        AAAAAAAAAAAAAAAAAAAAAA80 /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
+        AAAAAAAAAAAAAAAAAAAAAA81 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+        AAAAAAAAAAAAAAAAAAAAAA82 /* Suixing.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Suixing.app; sourceTree = BUILT_PRODUCTS_DIR; };
+        AAAAAAAAAAAAAAAAAAAAAA83 /* PairScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PairScanner.swift; sourceTree = "<group>"; };
+        AAAAAAAAAAAAAAAAAAAAAA8C = {
+            isa = PBXGroup;
+            children = (AAAAAAAAAAAAAAAAAAAAAA8D, AAAAAAAAAAAAAAAAAAAAAA8E,);
+            sourceTree = "<group>";
+        };
+        AAAAAAAAAAAAAAAAAAAAAA8D = {
+            isa = PBXGroup;
+            children = (
+                AAAAAAAAAAAAAAAAAAAAAA78 /* SuixingApp.swift */,
+                AAAAAAAAAAAAAAAAAAAAAA79 /* Protocol.swift */,
+                AAAAAAAAAAAAAAAAAAAAAA7A /* Security.swift */,
+                AAAAAAAAAAAAAAAAAAAAAA7B /* Relay.swift */,
+                AAAAAAAAAAAAAAAAAAAAAA7C /* Session.swift */,
+                AAAAAAAAAAAAAAAAAAAAAA7D /* Demo.swift */,
+                AAAAAAAAAAAAAAAAAAAAAA7E /* DevicesView.swift */,
+                AAAAAAAAAAAAAAAAAAAAAA83 /* PairScanner.swift */,
+                AAAAAAAAAAAAAAAAAAAAAA7F /* WorkspaceView.swift */,
+                AAAAAAAAAAAAAAAAAAAAAA80 /* ChatView.swift */,
+                AAAAAAAAAAAAAAAAAAAAAA81 /* Assets.xcassets */,
+            );
+            path = Suixing;
+            sourceTree = "<group>";
+        };
+        AAAAAAAAAAAAAAAAAAAAAA8E = {
+            isa = PBXGroup;
+            children = (AAAAAAAAAAAAAAAAAAAAAA82,);
+            name = Products;
+            sourceTree = "<group>";
+        };
+        AAAAAAAAAAAAAAAAAAAAAA96 = {
+            isa = PBXSourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (
+                AAAAAAAAAAAAAAAAAAAAAA64 /* SuixingApp.swift */,
+                AAAAAAAAAAAAAAAAAAAAAA65 /* Protocol.swift */,
+                AAAAAAAAAAAAAAAAAAAAAA66 /* Security.swift */,
+                AAAAAAAAAAAAAAAAAAAAAA67 /* Relay.swift */,
+                AAAAAAAAAAAAAAAAAAAAAA68 /* Session.swift */,
+                AAAAAAAAAAAAAAAAAAAAAA69 /* Demo.swift */,
+                AAAAAAAAAAAAAAAAAAAAAA6A /* DevicesView.swift */,
+                AAAAAAAAAAAAAAAAAAAAAA6E /* PairScanner.swift */,
+                AAAAAAAAAAAAAAAAAAAAAA6B /* WorkspaceView.swift */,
+                AAAAAAAAAAAAAAAAAAAAAA6C /* ChatView.swift */,
+            );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+        AAAAAAAAAAAAAAAAAAAAAA97 = {
+            isa = PBXFrameworksBuildPhase;
+            buildActionMask = 2147483647;
+            files = ();
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+        AAAAAAAAAAAAAAAAAAAAAA98 = {
+            isa = PBXResourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (AAAAAAAAAAAAAAAAAAAAAA6D,);
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+        AAAAAAAAAAAAAAAAAAAAAA50 /* Suixing */ = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = AAAAAAAAAAAAAAAAAAAAAAA0;
+            buildPhases = (AAAAAAAAAAAAAAAAAAAAAA96, AAAAAAAAAAAAAAAAAAAAAA97, AAAAAAAAAAAAAAAAAAAAAA98,);
+            buildRules = ();
+            dependencies = ();
+            name = Suixing;
+            productName = Suixing;
+            productReference = AAAAAAAAAAAAAAAAAAAAAA82;
+            productType = "com.apple.product-type.application";
+        };
+        AAAAAAAAAAAAAAAAAAAAAA51 = {
+            isa = PBXProject;
+            attributes = {
+                BuildIndependentTargetsInParallel = YES;
+                LastSwiftUpdateCheck = 1600;
+                LastUpgradeCheck = 1600;
+                TargetAttributes = {
+                    AAAAAAAAAAAAAAAAAAAAAA50 = { CreatedOnToolsVersion = 16.0; ProvisioningStyle = Automatic; };
+                };
+            };
+            buildConfigurationList = AAAAAAAAAAAAAAAAAAAAAAA1;
+            compatibilityVersion = "Xcode 14.0";
+            developmentRegion = "zh-Hans";
+            hasScannedForEncodings = 0;
+            knownRegions = ("zh-Hans", en, Base,);
+            mainGroup = AAAAAAAAAAAAAAAAAAAAAA8C;
+            productRefGroup = AAAAAAAAAAAAAAAAAAAAAA8E;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (AAAAAAAAAAAAAAAAAAAAAA50,);
+        };
+        AAAAAAAAAAAAAAAAAAAAAAAA = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+                ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+                CODE_SIGN_STYLE = Automatic;
+                CURRENT_PROJECT_VERSION = 6;
+                GENERATE_INFOPLIST_FILE = YES;
+                INFOPLIST_FILE = Suixing/Info.plist;
+                INFOPLIST_KEY_CFBundleDisplayName = "随行";
+                INFOPLIST_KEY_NSLocalNetworkUsageDescription = "用于连接你在局域网内选定的电脑，查看并继续 Codex 会话。";
+                INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+                INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+                INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+                INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+                INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+                LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks",);
+                MARKETING_VERSION = 1.4.0;
+                PRODUCT_BUNDLE_IDENTIFIER = app.suixing.mobile;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+                SUPPORTS_MACCATALYST = NO;
+                SWIFT_VERSION = 5.0;
+                TARGETED_DEVICE_FAMILY = 1;
+            };
+            name = Debug;
+        };
+        AAAAAAAAAAAAAAAAAAAAAAB4 = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ALWAYS_SEARCH_USER_PATHS = NO;
+                CLANG_ENABLE_MODULES = YES;
+                CLANG_ENABLE_OBJC_ARC = YES;
+                DEBUG_INFORMATION_FORMAT = dwarf;
+                ENABLE_TESTABILITY = YES;
+                IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+                ONLY_ACTIVE_ARCH = YES;
+                SDKROOT = iphoneos;
+                SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+                SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+            };
+            name = Debug;
+        };
+        AAAAAAAAAAAAAAAAAAAAAAAB = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+                ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+                CODE_SIGN_STYLE = Automatic;
+                CURRENT_PROJECT_VERSION = 6;
+                GENERATE_INFOPLIST_FILE = YES;
+                INFOPLIST_FILE = Suixing/Info.plist;
+                INFOPLIST_KEY_CFBundleDisplayName = "随行";
+                INFOPLIST_KEY_NSLocalNetworkUsageDescription = "用于连接你在局域网内选定的电脑，查看并继续 Codex 会话。";
+                INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+                INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+                INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+                INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+                INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+                LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks",);
+                MARKETING_VERSION = 1.4.0;
+                PRODUCT_BUNDLE_IDENTIFIER = app.suixing.mobile;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+                SUPPORTS_MACCATALYST = NO;
+                SWIFT_VERSION = 5.0;
+                TARGETED_DEVICE_FAMILY = 1;
+            };
+            name = Release;
+        };
+        AAAAAAAAAAAAAAAAAAAAAAB5 = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ALWAYS_SEARCH_USER_PATHS = NO;
+                CLANG_ENABLE_MODULES = YES;
+                CLANG_ENABLE_OBJC_ARC = YES;
+                DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+                ENABLE_TESTABILITY = NO;
+                IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+                ONLY_ACTIVE_ARCH = NO;
+                SDKROOT = iphoneos;
+                SWIFT_OPTIMIZATION_LEVEL = "-O";
+                SWIFT_COMPILATION_MODE = wholemodule;
+            };
+            name = Release;
+        };
+        AAAAAAAAAAAAAAAAAAAAAAA0 = {
+            isa = XCConfigurationList;
+            buildConfigurations = (AAAAAAAAAAAAAAAAAAAAAAAA, AAAAAAAAAAAAAAAAAAAAAAAB,);
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+        AAAAAAAAAAAAAAAAAAAAAAA1 = {
+            isa = XCConfigurationList;
+            buildConfigurations = (AAAAAAAAAAAAAAAAAAAAAAB4, AAAAAAAAAAAAAAAAAAAAAAB5,);
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+    };
+    rootObject = AAAAAAAAAAAAAAAAAAAAAA51;
+}

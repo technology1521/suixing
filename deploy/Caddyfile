@@ -1,0 +1,8 @@
+# Use on a dedicated host. Replace the example domain.
+relay.example.com {
+    header Strict-Transport-Security "max-age=31536000"
+    reverse_proxy 127.0.0.1:18858 {
+        header_up X-Real-IP {remote_host}
+        header_up -Cookie
+    }
+}

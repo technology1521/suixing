@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>随行 · 连接自己的电脑</title>
+  <link rel="icon" href="/mobile/icon-192.png">
+  <link rel="stylesheet" href="/mobile/app.css">
+  <script src="/mobile/downloads.js" defer></script>
+</head>
+<body>
+  <main>
+    <header><img src="/mobile/icon-192.png" alt="" width="38" height="38">随行 <span>· Codex</span></header>
+    <section class="hero">
+      <div>
+        <h1>在手机上接着聊</h1>
+        <p>新建会话就能直接聊。已有对话按文件夹分组，选项目就能交给电脑处理。手机用流量也能连接。</p>
+        <a class="apk" href="/mobile/downloads/Suixing.apk" download hidden>下载安卓 App <span>↓</span></a>
+        <small id="version" hidden>随行 1.5.1 · Android 8.0 及以上</small>
+      </div>
+      <img src="/mobile/connection.svg" width="320" height="200" alt="电脑和手机之间的会话">
+    </section>
+    <section class="pc">
+      <h2>下载电脑连接器 1.5.1</h2>
+      <p>Windows 双击打开随行窗口。Intel 和 AMD 电脑选 x64。</p>
+      <div class="files">
+        <a href="/mobile/downloads/companion-windows-amd64.exe" download>Windows x64 <span>↓</span></a>
+        <a href="/mobile/downloads/companion-windows-arm64.exe" download>Windows ARM64 <span>↓</span></a>
+        <a href="/mobile/downloads/companion-linux-amd64" download>Linux x64 <span>↓</span></a>
+        <a href="/mobile/downloads/companion-linux-arm64" download>Linux ARM64 <span>↓</span></a>
+      </div>
+      <a class="checks" href="/mobile/downloads/SHA256SUMS" download>下载 SHA-256 校验值</a>
+    </section>
+    <section>
+      <h2>从旧版升级</h2>
+      <p>已有配对无需重扫。安卓直接覆盖安装，别卸载旧版。Windows 等任务完成，退出旧连接器，保存新版到自己的文件夹，双击运行。</p>
+      <p>从 1.5.0 开始，两端会自动检查更新。Windows 点窗口或托盘菜单的「检查更新」。安卓点「我的电脑」里的「检查更新」，下载后按系统提示确认安装。</p>
+      <p>Linux 在连接器所在目录运行 <code>./companion-linux-amd64 -update</code>，完成后重启连接器。ARM64 请替换文件名。</p>
+    </section>
+    <section>
+      <h2>第一次连接</h2>
+      <ol>
+        <li>用平时运行 Codex 的账号打开连接器。Windows 关闭窗口后随行会留在系统托盘，点图标可重新打开。
+        </li>
+        <li>打开随行，点「扫一扫连接电脑」，扫电脑窗口里的最新二维码。核对下方中继地址，点「配对电脑」。
+          <div class="origin"><code id="site"></code><button id="copy" type="button">复制地址</button></div>
+        </li>
+        <li>在自己的电脑上核对授权范围，输入手机显示的 6 位核对码。Windows 点「确认配对」，Linux 按回车。手机会自动打开会话列表。</li>
+        <li>点「新建会话」直接发送消息。要操作项目文件，点「直接聊天」选择已授权的文件夹。</li>
+        <li>在新会话或已有会话里选择文件后发送，每次一个，最大 10 MB。PDF、表格等请选可操作文件的项目。</li>
+      </ol>
+      <p>需要操作 Windows 应用时，在电脑上点「开启 Windows 桌面任务」。手机点「新建会话」→「直接聊天」→「Windows 桌面」。退出随行后会停用。请先核对命令，批准后它可能操作桌面和文件。请保持电脑解锁并登录目标应用。</p>
+      <p>旧版只读用户升级时，可在电脑上选「保留只读」或「跟随 Codex」。跟随后，已配对手机可在受信任的项目中续聊和处理审批。指定过目录的配对保留原范围。</p>
+      <p>配对后可查看当前系统用户的普通会话与归档。直接聊天不操作项目文件。请勿分享配对码和二维码。</p>
+    </section>
+  </main>
+</body>
+</html>
